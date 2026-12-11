@@ -1,0 +1,57 @@
+{
+  "source": "https://storage.googleapis.com/quickdraw_dataset/full/numpy_bitmap/",
+  "categories": [
+    {
+      "name": "apple",
+      "original_count": 144722,
+      "selected_count": 352,
+      "train": 256,
+      "validation": 48,
+      "test": 48
+    },
+    {
+      "name": "crown",
+      "original_count": 134089,
+      "selected_count": 352,
+      "train": 256,
+      "validation": 48,
+      "test": 48
+    },
+    {
+      "name": "umbrella",
+      "original_count": 124084,
+      "selected_count": 352,
+      "train": 256,
+      "validation": 48,
+      "test": 48
+    },
+    {
+      "name": "snail",
+      "original_count": 133757,
+      "selected_count": 352,
+      "train": 256,
+      "validation": 48,
+      "test": 48
+    },
+    {
+      "name": "tree",
+      "original_count": 144721,
+      "selected_count": 352,
+      "train": 256,
+      "validation": 48,
+      "test": 48
+    }
+  ],
+  "seed": 2026,
+  "train_count": 1280,
+  "validation_count": 240,
+  "test_count": 240,
+  "selected_total": 1760,
+  "pixel_range": "[0,1]",
+  "image_shape": [
+    28,
+    28,
+    1
+  ],
+  "sampling": "per-category random choice without replacement; disjoint splits"
+}
